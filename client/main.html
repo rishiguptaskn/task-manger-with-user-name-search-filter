@@ -1,0 +1,36 @@
+<head>
+  <title>Contact Manager</title>
+</head>
+
+<body>
+  {{> contactManager}}
+</body>
+
+<template name="contactManager">
+  <h1>Contact Manager</h1>
+
+  <!-- Add Contact Form -->
+
+  <form id="addContact">
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="phone" placeholder="Phone" required>
+    <button>Add</button>
+  </form>
+
+  <!-- Search -->
+
+  <input type="text" id="search" placeholder="Search contacts…">
+
+  <!-- List -->
+   
+  <ul>
+    {{#each filteredContacts}}
+      <li>
+        <strong>{{name}}</strong> - {{email}} - {{phone}}
+        <button class="edit">Edit</button>
+        <button class="delete">Delete</button>
+      </li>
+    {{/each}}
+  </ul>
+</template>

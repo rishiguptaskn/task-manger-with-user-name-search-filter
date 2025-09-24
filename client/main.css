@@ -1,0 +1,91 @@
+/* body {
+  padding: 10px;
+  font-family: sans-serif;
+} */
+body {
+  background: #b7cee5;
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Center and style the form */
+#addContact {
+  max-width: 400px;
+  margin: 0 auto 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#addContact input,
+#addContact button {
+  flex: 1 1 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#addContact button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#addContact button:hover {
+  background: #45a049;
+}
+
+/* --- Search Box --- */
+#search {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto 30px auto;   /* centers horizontally */
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+/* --- Contact List --- */
+ul {
+  list-style: none;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+ul li {
+  background: #fff;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul li button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+ul li .edit {
+  background: #2196F3;
+  color: white;
+}
+
+ul li .delete {
+  background: #f44336;
+  color: white;
+}
